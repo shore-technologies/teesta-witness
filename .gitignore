@@ -1,0 +1,5 @@
+.tools/
+output/
+*.log
+*.tmp
+.idea/
